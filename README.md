@@ -86,7 +86,7 @@ Allows users to manage locally saved preferences and notification settings.
 Clone the repository:
 
 bash
-git clone https://github.com/YOUR-GITHUB-USERNAME/TalentBridge-AI.git
+git clone [https://github.com/jamesdmljay/TalentBridge-AI.git]
 
 
 Navigate into the project directory:
